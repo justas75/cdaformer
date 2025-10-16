@@ -1,0 +1,21 @@
+# 忽略数据集目录
+data/
+dataset/
+datasets/
+# 忽略特定数据文件
+*.csv
+*.json
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.mat
+# 忽略大型压缩文件
+*.zip
+*.tar
+*.gz
+*.7z
+
